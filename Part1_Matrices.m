@@ -1,0 +1,18 @@
+A = magic(6);
+disp(' Magic Matrix A:');
+disp(A);
+A(:,1) = [1; -2; -3; -4; -5; -6];
+disp('Modified Matrix A:');
+disp(A);
+z = [1;2;3;4;5;6];
+disp('Vector z:');
+disp(z);
+x = A \ z;
+disp('Solution x:');
+disp(x);
+d = det(A);
+disp('Determinant of A:');
+disp(d);
+subA = A(2:4,3:5);
+disp('Submatrix (rows 2-4, columns 3-5):');
+disp(subA);
